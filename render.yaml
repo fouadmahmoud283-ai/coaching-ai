@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: online-coaching-backend
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MODEL_NAME
+        value: models/gemini-2.5-flash
+      - key: FRONTEND_ORIGIN
+        value: "*"
+      - key: USE_GEMINI
+        value: "true"
+      - key: PORT
+        value: "8000"

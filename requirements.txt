@@ -1,0 +1,16 @@
+fastapi==0.109.0
+uvicorn[standard]==0.23.2
+requests==2.31.0
+pydantic>=2.7.0
+pydantic-settings>=2.0.0
+python-dotenv==1.0.0
+typing-extensions==4.7.1
+# Optional: langchain & openai compatible libs (install if integrating LLM)
+langchain>=0.0.300
+openai>=0.27.8
+google-genai>=0.1.0
+passlib
+bcrypt==3.2.0
+python-jose[cryptography]
+python-multipart
+email-validator
